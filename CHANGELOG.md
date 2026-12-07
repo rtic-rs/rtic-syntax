@@ -9,6 +9,12 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Changed
 
+## [v2.0.0] - 2026-12-08
+
+### Added
+
+### Changed
+
 - Update syn to v2: Enables Rust Edition 2024
 
 ### Fixed
